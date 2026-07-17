@@ -14,7 +14,12 @@
 * variables/arrays are declared and initialized;
  * print(Welcome);
  * update userInput;
- * while (userInput = Y) {program runs and userInput is updated};
+ *
+ * while (userInput = Y) {
+ * switch(resonse){static method called}
+ * userInput is updated
+ * }
+ *
  * print(Farewell);
  * static methods are declared and defined;
 *********************************************
