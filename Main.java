@@ -11,7 +11,7 @@
  *	It contains an assortment of facts and statistics, as well as functionality to make relevant calculations.
 *********************************************
 *	ALGORITHM:
-* variables are declared and initialized;
+* variables/arrays are declared and initialized;
  * print(Welcome);
  * update userInput;
  * while (userInput = Y) {program runs and userInput is updated};
