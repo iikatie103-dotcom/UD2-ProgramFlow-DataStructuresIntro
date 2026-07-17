@@ -185,7 +185,7 @@ public class Main {
   //It won't grow 2100 for EVERY species, but it's a general estimate
   public static void calculateGrowth(int currentPop, int years){
     int projectedPop = currentPop + (2100 * years);
-    System.out.println("In " + years + " years, the projected population grows to: " + projectedPop);
+    System.out.printf("In %d years, the projected population grows to: %,d", years, projectedPop);
   }
 
 
