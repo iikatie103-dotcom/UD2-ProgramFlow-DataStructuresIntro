@@ -7,7 +7,7 @@
 *	<Unit Deliverable 2 - The Giraffe Research Program>
 *********************************************
 *	PROGRAM DESCRIPTION:
-*	The Giraffe Research Program is an application designed to educate users on the giraffe species and populations.
+*	The Giraffe Research Program is an application designed to educate users on giraffes.
  *	It contains an assortment of facts and statistics, as well as functionality to make relevant calculations.
 *********************************************
 *	ALGORITHM:
